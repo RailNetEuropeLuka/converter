@@ -1,0 +1,173 @@
+parameter,iri,xml_name,data_format,parameter_of
+Body C,http://data.europa.eu/949/Body,,,
+Bridge C,http://data.europa.eu/949/Bridge,,,
+Contact Line System C,http://data.europa.eu/949/ContactLineSystem,,,
+ERA Document C,http://data.europa.eu/949/Document,,,
+ERA Feature C,http://data.europa.eu/949/Feature,,,
+ETCS C,http://data.europa.eu/949/ETCS,,,
+Hot Axle Box Detector C,http://data.europa.eu/949/HABD,,,
+Infrastructure element C,http://data.europa.eu/949/InfrastructureElement,,,
+Kilometric Post C,http://data.europa.eu/949/KilometricPost,,,
+Level crossing C,http://data.europa.eu/949/LevelCrossing,,,
+Linear Element C,http://data.europa.eu/949/LinearElement,,,
+Linear Element Section C,http://data.europa.eu/949/LinearElementSection,,,
+Linear Positioning System C,http://data.europa.eu/949/LinearPositioningSystem,,,
+Linear Positioning System Coordinate C,http://data.europa.eu/949/LinearPositioningSystemCoordinate,,,
+Lineside indications of distance C,http://data.europa.eu/949/LinesideDistanceIndication,,,
+Load capability C,http://data.europa.eu/949/LoadCapability,,,
+Maximum magnetic field C,http://data.europa.eu/949/MaximumMagneticField,,,
+Minimum radius of vertical curve C,http://data.europa.eu/949/MinimumVerticalRadius,,,
+Minimum Vehicle Impedance C,http://data.europa.eu/949/MinVehicleImpedance,,,
+Net Area Reference C,http://data.europa.eu/949/NetAreaReference,,,
+Net Basic Reference C,http://data.europa.eu/949/NetBasicReference,,,
+Net element C,http://data.europa.eu/949/NetElement,,,
+Net Linear Reference C,http://data.europa.eu/949/NetLinearReference,,,
+Net Point Reference C,http://data.europa.eu/949/NetPointReference,,,
+Net Relation C,http://data.europa.eu/949/NetRelation,,,
+Non-Linear Element C,http://data.europa.eu/949/NonLinearElement,,,
+Operational Point C,http://data.europa.eu/949/OperationalPoint,OperationalPoint,,
+Organisation Role C,http://data.europa.eu/949/OrganisationRole,,,
+Orientation C,http://data.europa.eu/949/Orientation,,,
+Parameter applicability C,http://data.europa.eu/949/ParameterApplicability,,,
+Phase info C,http://data.europa.eu/949/PhaseInfo,,,
+Platform edge C,http://data.europa.eu/949/PlatformEdge,OPTrackPlatform,,
+Primary Location C,http://data.europa.eu/949/PrimaryLocation,,,
+Radio Block Center C,http://data.europa.eu/949/RadioBlockCenter,,,
+Reference border point C,http://data.europa.eu/949/ReferenceBorderPoint,,,
+"Requirements for number of raised pantographs and spacing between them, at the given speed C",http://data.europa.eu/949/RaisedPantographsDistanceAndSpeed,,,
+Running track C,http://data.europa.eu/949/RunningTrack,,,
+Section Of Line C,http://data.europa.eu/949/SectionOfLine,SectionOfLine,,
+Section with train detection limitation C,http://data.europa.eu/949/FrenchTrainDetectionSystemLimitation,,,
+Siding C,http://data.europa.eu/949/Siding,OPSiding,,
+Signal C,http://data.europa.eu/949/Signal,,,
+Special area C,http://data.europa.eu/949/SpecialArea,,,
+Special tunnel area C,http://data.europa.eu/949/SpecialTunnelArea,,,
+Subset with common characteristics C,http://data.europa.eu/949/CommonCharacteristicsSubset,,,
+Subsidiary location C,http://data.europa.eu/949/SubsidiaryLocation,,,
+Switch C,http://data.europa.eu/949/Switch,,,
+System separation info C,http://data.europa.eu/949/SystemSeparationInfo,,,
+Temporal Feature C,http://data.europa.eu/949/TemporalFeature,,,
+Topological Coordinate C,http://data.europa.eu/949/TopologicalCoordinate,,,
+Track C,http://data.europa.eu/949/Track,SOLTrack;OPTrack,,
+Train Detection System C,http://data.europa.eu/949/TrainDetectionSystem,,,
+Tunnel C,http://data.europa.eu/949/Tunnel,OPTrackTunnel;OPSidingTunnel;SOLTunnel,,
+Organisation code DP,http://data.europa.eu/949/organisationCode,SOLIMCode;OPTrackPlatformIMCode;OPSidingIMCode;OPTrackTunnelIMCode;OPSidingTunnelIMCode;SOLTunnelIMCode;OPTrackIMCode,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/OrganisationRole
+National line identification OP,http://data.europa.eu/949/nationalLine,SOLLineIdentification,http://data.europa.eu/949/LinearPositioningSystem,http://data.europa.eu/949/SectionOfLine
+Operational point at start of section of line OP,http://data.europa.eu/949/opStart,SOLOPStart,http://data.europa.eu/949/OperationalPoint,http://data.europa.eu/949/SectionOfLine
+Operational point at end of section of line OP,http://data.europa.eu/949/opEnd,SOLOPEnd,http://data.europa.eu/949/OperationalPoint,http://data.europa.eu/949/SectionOfLine
+Length of section of line DP,http://data.europa.eu/949/lengthOfSectionOfLine,SOLLength,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#double,http://data.europa.eu/949/SectionOfLine
+Nature of Section of Line OP,http://data.europa.eu/949/solNature,SOLNature,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/SectionOfLine
+Identification of track DP,http://data.europa.eu/949/trackId,SOLTrackIdentification;OPTrackIdentification,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/RunningTrack
+Normal running direction OP,http://data.europa.eu/949/trackDirection,SOLTrackDirection,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/RunningTrack
+EC declaration of verification for infrastructure element relating to compliance with the requirements from TSIs applicable to infrastructure subsystem DP,http://data.europa.eu/949/verificationINF,IDE_ECVerification,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+EI declaration of demonstration (as defined in Commission 2014/881/EU (2)) relating to compliance with the requirements from TSIs applicable to infrastructure subsystem DP,http://data.europa.eu/949/demonstrationINF,IDE_EIDemonstration,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+TEN classification of track OP,http://data.europa.eu/949/tenClassification,IPP_TENClass;IPL_TENClass,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/PlatformEdge;http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/Siding;http://data.europa.eu/949/CommonCharacteristicsSubset
+TEN geographic information system identity (GIS ID) DP,http://data.europa.eu/949/tenGISId,IPP_TENGISID,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Category of line OP,http://data.europa.eu/949/lineCategory,IPP_LineCat,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Part of a Railway Freight Corridor OP,http://data.europa.eu/949/freightCorridor,IPP_FreightCorridor,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Load capability OP,http://data.europa.eu/949/trackLoadCapability,IPP_LoadCap,http://data.europa.eu/949/LoadCapability,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+National classification for load capability DP,http://data.europa.eu/949/nationalLoadCapability,IPP_NCLoadCap,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Compliance of structures with the High Speed Load Model (HSLM) DP,http://data.europa.eu/949/highSpeedLoadModelCompliance,IPP_HSLMCompliant,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Railway location of structures requiring specific checks DP,http://data.europa.eu/949/structureCheckLocation,IPP_StructureCheckLoc,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#double,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Document with the procedure(s) for static and dynamic route compatibility checks OP,http://data.europa.eu/949/compatibilityProcedureDocument,IPP_StructureCheckDocRef,http://data.europa.eu/949/Document,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Maximum permitted speed DP,http://data.europa.eu/949/maximumPermittedSpeed,IPP_MaxSpeed,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#integer,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Temperature range OP,http://data.europa.eu/949/temperatureRange,IPP_TempRange,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/VehicleType
+Maximum altitude DP,http://data.europa.eu/949/maximumAltitude,IPP_MaxAltitude,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#double,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Existence of severe climatic conditions DP,http://data.europa.eu/949/hasSevereWeatherConditions,IPP_SevereClimateCon,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Gauging OP,http://data.europa.eu/949/gaugingProfile,ILL_Gauging,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/VehicleType
+Railway location of particular points requiring specific checks DP,http://data.europa.eu/949/gaugingCheckLocation,ILL_GaugeCheckLoc,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Document with the transversal section of the particular points requiring specific checks OP,http://data.europa.eu/949/gaugingTransversalDocument,ILL_GaugeCheckDocRef,http://data.europa.eu/949/Document,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Standard combined transport profile number for swap bodies OP,http://data.europa.eu/949/profileNumberSwapBodies,ILL_ProfileNumSwapBodies,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Standard combined transport profile number for semi-trailers OP,http://data.europa.eu/949/profileNumberSemiTrailers,ILL_ProfileNumSemiTrailers,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Specific information DP,http://data.europa.eu/949/specificInformation,ILL_SpecificInfo,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Gradient profile DP,http://data.europa.eu/949/gradientProfile,ILL_GradProfile,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Minimum radius of horizontal curve DP,http://data.europa.eu/949/minimumHorizontalRadius,ILL_MinRadHorzCurve,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#integer,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/VehicleType
+Nominal track gauge OP,http://data.europa.eu/949/wheelSetGauge,ITP_NomGauge,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/VehicleType
+Cant deficiency DP,http://data.europa.eu/949/cantDeficiency,ITP_CantDeficiency,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#integer,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Rail inclination OP,http://data.europa.eu/949/railInclination,ITP_RailInclination,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/VehicleType
+Existence of ballast DP,http://data.europa.eu/949/hasBallast,ITP_Ballast,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+TSI compliance of in-service values for switches and crossings DP,http://data.europa.eu/949/tsiSwitchCrossing,ISC_TSISwitchCrossing,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Minimum wheel diameter for fixed obtuse crossings DP,http://data.europa.eu/949/minimumWheelDiameter,ISC_MinWheelDiaFixObtuseCrossings,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#integer,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/VehicleType
+Maximum train deceleration DP,http://data.europa.eu/949/maximumTrainDeceleration,ILR_MaxDeceleration,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#double,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Document with the conditions for the use of eddy current brakes OP,http://data.europa.eu/949/eddyCurrentBrakingConditionsDocument,ILR_ECBDocRef,http://data.europa.eu/949/Document,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Document with the conditions for the use of magnetic brakes OP,http://data.europa.eu/949/magneticBrakingConditionsDocument,ILR_MBDocRef,http://data.europa.eu/949/Document,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Use of flange lubrication forbidden DP,http://data.europa.eu/949/flangeLubeForbidden,IHS_FlangeLubeForbidden,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Existence of level crossings DP,http://data.europa.eu/949/hasLevelCrossings,IHS_LevelCrossing,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Acceleration allowed near level crossing OP,http://data.europa.eu/949/accelerationLevelCrossing,IHS_AccelerationLevelCrossing,http://data.europa.eu/949/Document,http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/Track
+Existence of trackside hot axle box detector (HABD) DP,http://data.europa.eu/949/hasHotAxleBoxDetector,IHS_HABDExist,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Trackside HABD TSI compliant DP,http://data.europa.eu/949/hotAxleBoxDetectorTSICompliant,IHS_TSIHABD,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/HABD
+Identification of trackside HABD DP,http://data.europa.eu/949/hotAxleBoxDetectorIdentification,IHS_HABDID,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/HABD
+Generation of trackside HABD DP,http://data.europa.eu/949/hotAxleBoxDetectorGeneration,IHS_HABDGen,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/HABD
+Railway location of trackside HABD DP,http://data.europa.eu/949/hotAxleBoxDetectorLocation,IHS_HABDLoc,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#double,http://data.europa.eu/949/HABD
+Direction of measurement of trackside HABD OP,http://data.europa.eu/949/hotAxleBoxDetectorDirection,IHS_HABDDirection,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/HABD
+Steady red lights required DP,http://data.europa.eu/949/redLightsRequired,IHS_RedLights,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Belonging to a quieter route DP,http://data.europa.eu/949/isQuietRoute,IHS_QuietRoute,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Tunnel identification DP,http://data.europa.eu/949/tunnelIdentification,SOLTunnelIdentification;OPTrackTunnelIdentification;OPSidingTunnelIdentification,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/Tunnel
+Start of tunnel kilometer OP,http://data.europa.eu/949/lineReferenceTunnelStart,SOLTunnelStart,http://data.europa.eu/949/NetPointReference,http://data.europa.eu/949/Tunnel
+Start of tunnel location OP,http://data.europa.eu/949/startLocation,SOLTunnelStart,http://data.europa.eu/949/http://www.opengis.net/ont/sf#Point,http://data.europa.eu/949/Tunnel
+End of tunnel OP,http://data.europa.eu/949/endLocation,SOLTunnelEnd,http://data.europa.eu/949/http://www.opengis.net/ont/sf#Point,http://data.europa.eu/949/Tunnel
+End of tunnel kilometer OP,http://data.europa.eu/949/lineReferenceTunnelEnd,SOLTunnelEnd,http://data.europa.eu/949/NetPointReference,http://data.europa.eu/949/Tunnel
+EC declaration of verification relating to compliance with the requirements from TSIs applicable to railway tunnel DP,http://data.europa.eu/949/verificationSRT,ITU_ECVerification,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/Tunnel
+EI declaration of demonstration (as defined in Recommendation 2014/881/EU) relating to compliance with the requirements from TSIs applicable to railway tunnel DP,http://data.europa.eu/949/demonstrationSRT,ITU_EIDemonstration,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/Tunnel
+Length of tunnel DP,http://data.europa.eu/949/lengthOfTunnel,ITU_Length,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#double,http://data.europa.eu/949/Tunnel
+Cross section area DP,http://data.europa.eu/949/crossSectionArea,ITU_CrossSectionArea,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#integer,http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/Tunnel
+Compliance of the tunnel with TSI INF DP,http://data.europa.eu/949/complianceInfTsi,ITU_TSITunnel,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/Tunnel
+Document available from the IM with precise description of the tunnel OP,http://data.europa.eu/949/tunnelDocRef,ITU_TunnelDocRef,http://data.europa.eu/949/Document,http://data.europa.eu/949/Tunnel
+Existence of emergency plan DP,http://data.europa.eu/949/hasEmergencyPlan,ITU_EmergencyPlan,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/Tunnel
+Fire category of rolling stock required OP,http://data.europa.eu/949/rollingStockFireCategory,ITU_FireCatReq,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/Tunnel
+National fire category of rolling stock required DP,http://data.europa.eu/949/nationalRollingStockFireCategory,ITU_NatFireCatReq,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/Tunnel
+EC declaration of verification for track relating to compliance with the requirements from TSIs applicable to energy subsystem DP,http://data.europa.eu/949/verificationENE,EDE_ECVerification,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+EI declaration of demonstration (as defined Recommendation 2014/881/EU) for track relating to compliance with the requirements from TSIs applicable to energy subsystem DP,http://data.europa.eu/949/demonstrationENE,EDE_EIDemonstration,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Type of contact line system OP,http://data.europa.eu/949/contactLineSystemType,ECS_SystemType,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/ContactLineSystem
+Energy supply system (Voltage and frequency) OP,http://data.europa.eu/949/energySupplySystem,ECS_VoltFreq,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/ContactLineSystem;http://data.europa.eu/949/VehicleType
+Umax2 for the French network DP,http://data.europa.eu/949/umax2,ECS_Umax2,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#integer,http://data.europa.eu/949/ContactLineSystem
+Maximum train current DP,http://data.europa.eu/949/maxTrainCurrent,ECS_MaxTrainCurrent,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#integer,http://data.europa.eu/949/ContactLineSystem
+Maximum current at standstill per pantograph DP,http://data.europa.eu/949/maxCurrentStandstillPantograph,ECS_MaxStandstillCurrent,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#integer,http://data.europa.eu/949/ContactLineSystem;http://data.europa.eu/949/Siding;http://data.europa.eu/949/VehicleType
+Permission for regenerative braking OP,http://data.europa.eu/949/conditionalRegenerativeBrake,ECS_RegenerativeBraking,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/ContactLineSystem
+Maximum contact wire height DP,http://data.europa.eu/949/maximumContactWireHeight,ECS_MaxWireHeight,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#double,http://data.europa.eu/949/ContactLineSystem;http://data.europa.eu/949/Siding;http://data.europa.eu/949/VehicleType
+Minimum contact wire height DP,http://data.europa.eu/949/minimumContactWireHeight,ECS_MinWireHeight,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#double,http://data.europa.eu/949/ContactLineSystem;http://data.europa.eu/949/VehicleType
+Accepted TSI compliant pantograph heads OP,http://data.europa.eu/949/tsiPantographHead,EPA_TSIHeads,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Accepted other pantograph heads OP,http://data.europa.eu/949/otherPantographHead,EPA_OtherHeads,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+"Requirements for number of raised pantographs and spacing between them, at the given speed OP",http://data.europa.eu/949/trackRaisedPantographsDistanceAndSpeed,EPA_NumRaisedSpeed,http://data.europa.eu/949/RaisedPantographsDistanceAndSpeed,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Contact strip material metallic content DP,http://data.europa.eu/949/contactStripMaterialMetallicContent,EPA_StripMaterial,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#integer,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Permitted contact strip material OP,http://data.europa.eu/949/contactStripMaterial,EPA_StripMaterial,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/VehicleType
+Phase separation DP,http://data.europa.eu/949/hasPhaseSeparation,EOS_Phase,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Information on phase separation OP,http://data.europa.eu/949/trackPhaseInfo,EOS_InfoPhase,http://data.europa.eu/949/PhaseInfo,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+System separation DP,http://data.europa.eu/949/hasSystemSeparation,EOS_System,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Information on system separation OP,http://data.europa.eu/949/trackSystemSeparationInfo,EOS_InfoSystem,http://data.europa.eu/949/SystemSeparationInfo,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Distance between signboard and phase separation ending DP,http://data.europa.eu/949/distSignToPhaseEnd,EOS_DistSignToPhaseEnd,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#integer,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Current or power limitation on board required DP,http://data.europa.eu/949/currentLimitationRequired,ERS_PowerLimitOnBoard,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/ContactLineSystem
+Contact force permitted DP,http://data.europa.eu/949/permittedContactForce,ERS_ContactForce,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Automatic dropping device required DP,http://data.europa.eu/949/automaticDroppingDeviceRequired,ERS_AutoDropRequired,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+"EC declaration of verification for track relating to compliance with the requirements from TSIs applicable to control, command signalling subsystem DP",http://data.europa.eu/949/verificationCCS,CDE_ECVerification,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Maximum braking distance requested DP,http://data.europa.eu/949/maximumBrakingDistance,CBP_MaxBrakeDist,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#integer,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Availability by the IM of additional information DP,http://data.europa.eu/949/hasAdditionalBrakingInformation,CBP_AddInfoAvailable,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Documents available by the IM relating to braking performance OP,http://data.europa.eu/949/additionalBrakingInformationDocument,CBP_BrakePerfDocRef,http://data.europa.eu/949/Document,http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Existence of rules and restrictions of a strictly local nature DP,http://data.europa.eu/949/localRulesOrRestrictions,RUL_LocalRulesOrRestrictions,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/OperationalPoint;http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Documents regarding the rules or restrictions of a strictly local nature available by the IM OP,http://data.europa.eu/949/localRulesOrRestrictionsDoc,RUL_LocalRulesOrRestrictionsDocRef,http://data.europa.eu/949/Document,http://data.europa.eu/949/OperationalPoint;http://data.europa.eu/949/RunningTrack;http://data.europa.eu/949/CommonCharacteristicsSubset
+Name of operational point DP,http://data.europa.eu/949/opName,OPName,http://data.europa.eu/949/http://www.w3.org/1999/02/22-rdf-syntax-ns#langString,http://data.europa.eu/949/OperationalPoint
+Unique OP ID DP,http://data.europa.eu/949/uopid,UniqueOPID,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/OperationalPoint
+Primary location OP,http://data.europa.eu/949/primaryLocation,OPTafTapCode,http://data.europa.eu/949/PrimaryLocation,http://data.europa.eu/949/InfrastructureElement
+Type of operational point OP,http://data.europa.eu/949/opType,OPType,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/OperationalPoint
+Type of track gauge changeover facility DP,http://data.europa.eu/949/opTypeGaugeChangeover,OPTypeGaugeChangeover,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/OperationalPoint
+Kilometer number DP,http://data.europa.eu/949/kilometer,OPRailwayLocation,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#double,http://data.europa.eu/949/KilometricPost
+Diesel or other thermal traction allowed DP,http://data.europa.eu/949/dieselThermalAllowed,ITU_DieselThermAllowed,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/CommonCharacteristicsSubset;http://data.europa.eu/949/Tunnel
+Identification of platform DP,http://data.europa.eu/949/platformId,OPTrackPlatformIdentification,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/PlatformEdge
+Usable length of platform DP,http://data.europa.eu/949/lengthOfPlatform,IPL_Length,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#double,http://data.europa.eu/949/PlatformEdge
+Height of platform OP,http://data.europa.eu/949/platformHeight,IPL_Height,http://www.w3.org/2004/02/skos/core#Concept,http://data.europa.eu/949/PlatformEdge;http://data.europa.eu/949/CommonCharacteristicsSubset
+Existence of platform assistance for starting train DP,http://data.europa.eu/949/assistanceStartingTrain,IPL_AssistanceStartingTrain,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/PlatformEdge;http://data.europa.eu/949/CommonCharacteristicsSubset
+Range of use of the platform boarding aid DP,http://data.europa.eu/949/areaBoardingAid,IPL_AreaBoardingAid,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#integer,http://data.europa.eu/949/PlatformEdge;http://data.europa.eu/949/CommonCharacteristicsSubset
+Identification of siding DP,http://data.europa.eu/949/sidingId,OPSidingIdentification,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/Siding
+Usable length of siding DP,http://data.europa.eu/949/lengthOfSiding,IPP_Length,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#double,http://data.europa.eu/949/Siding
+Gradient for stabling tracks DP,http://data.europa.eu/949/gradient,ILL_Gradient,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#double,http://data.europa.eu/949/Siding;http://data.europa.eu/949/CommonCharacteristicsSubset
+Minimum radius of vertical curve OP,http://data.europa.eu/949/minimumVerticalRadius,ILL_MinRadVertCurve,http://data.europa.eu/949/MinimumVerticalRadius,http://data.europa.eu/949/Siding;http://data.europa.eu/949/CommonCharacteristicsSubset
+Existence of toilet discharge DP,http://data.europa.eu/949/hasToiletDischarge,ITS_ToiletDischarge,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/Siding;http://data.europa.eu/949/CommonCharacteristicsSubset
+Existence of external cleaning facilities DP,http://data.europa.eu/949/hasExternalCleaning,ITS_ExternalCleaning,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/Siding;http://data.europa.eu/949/CommonCharacteristicsSubset
+Existence of water restocking DP,http://data.europa.eu/949/hasWaterRestocking,ITS_WaterRestocking,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/Siding;http://data.europa.eu/949/CommonCharacteristicsSubset
+Existence of refuelling DP,http://data.europa.eu/949/hasRefuelling,ITS_Refuelling,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/Siding;http://data.europa.eu/949/CommonCharacteristicsSubset
+Existence of sand restocking DP,http://data.europa.eu/949/hasSandRestocking,ITS_SandRestocking,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/Siding;http://data.europa.eu/949/CommonCharacteristicsSubset
+Existence of electric shore supply DP,http://data.europa.eu/949/hasElectricShoreSupply,ITS_ElectricShoreSupply,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/Siding;http://data.europa.eu/949/CommonCharacteristicsSubset
+Line identifier DP,http://data.europa.eu/949/lineId,SOLLineIdentification,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/LinearPositioningSystem
+Primary location code DP,http://data.europa.eu/949/primaryLocationCode,OPTafTapCode,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#string,http://data.europa.eu/949/PrimaryLocation
+Section with train detection limitation DP,http://data.europa.eu/949/frenchTrainDetectionSystemLimitationApplicable,CTD_TCLimitation,http://data.europa.eu/949/http://www.w3.org/2001/XMLSchema#boolean,http://data.europa.eu/949/FrenchTrainDetectionSystemLimitation
+,,,,
